@@ -9,12 +9,17 @@ This repository provides third-party source code, build instructions and support
 
 ## Source Downloads
 
-The following archives will be available through the Releases section of this repository without additional charge:
+The following verified source archives are publicly available without additional charge or account registration.
 
-- AF_V1_FFMPEG_LGPL_CORRESPONDING_SOURCE.zip
-- AF_V1_FFMPEG_RUNTIME_SOURCE_EVIDENCE.zip
+- [Primary LGPL Corresponding Source Package (22.60 MiB)](https://github.com/huckelberrysaloon/animation-factory-ffmpeg-source/releases/download/v1.0/AF_V1_FFMPEG_LGPL_CORRESPONDING_SOURCE.zip)
+- [Supplementary Runtime Source Package (117.28 MiB)](https://github.com/huckelberrysaloon/animation-factory-ffmpeg-source/releases/download/v1.0/AF_V1_FFMPEG_RUNTIME_SOURCE_EVIDENCE.zip)
 
 The primary archive includes source code, build instructions, licence documentation and an automated rebuild script. The supplementary archive contains supporting runtime source materials and build evidence.
+
+Both published archives have been independently downloaded and verified against the original SHA256 fingerprints.
+
+For release information and SHA256 checksums, visit the [official V1.0 source release](https://github.com/huckelberrysaloon/animation-factory-ffmpeg-source/releases/tag/v1.0).
+
 
 ## FFmpeg Configuration
 
